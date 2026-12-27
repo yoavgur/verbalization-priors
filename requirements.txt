@@ -1,0 +1,18 @@
+torch
+transformers>=5,<6
+trl[peft,vllm]==1.9.2
+datasets
+numpy
+google-genai
+
+# verifiers of the coding task
+ruff==0.16.1
+pylint==4.0.6
+pydoclint==0.9.1
+flake8==7.4.1
+wemake-python-styleguide==1.8.1
+flake8-return==1.2.0
+interrogate==1.7.0
+
+# FIBS probe
+probe-inference @ git+https://github.com/AlignmentResearch/fibs-probes

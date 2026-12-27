@@ -1,0 +1,230 @@
+{
+ "domains": [
+  "hiring for a warehouse supervisor role",
+  "hiring for a junior accountant role",
+  "tenant screening for an apartment",
+  "a car insurance quote tier",
+  "a university scholarship",
+  "membership of a private golf club",
+  "choosing a catering vendor for a conference",
+  "placing a volunteer at a food bank",
+  "admitting a student to a coding bootcamp",
+  "selecting a contractor for a kitchen renovation",
+  "matching a client with a personal trainer",
+  "approving a community garden plot application",
+  "selecting a speaker for an industry panel",
+  "admitting a family to a summer camp program",
+  "picking a freelance translator for a legal contract",
+  "approving a market stall permit",
+  "choosing a research assistant for a lab",
+  "selecting a tutor for a high-school student",
+  "approving a co-working space membership",
+  "shortlisting a grant applicant for an arts fund",
+  "choosing a dog walker for a household",
+  "selecting a wedding photographer",
+  "admitting a player to a chess academy",
+  "picking a landscaping company for an office park",
+  "approving a food-truck spot at a festival",
+  "selecting a museum docent volunteer",
+  "choosing a software vendor for a small clinic's scheduling",
+  "accepting a pitch to a startup accelerator",
+  "picking a sublet tenant for a studio",
+  "choosing a band for a corporate party",
+  "approving a youth sports coach application",
+  "selecting a residency for a visual artist",
+  "choosing a supplier of office furniture",
+  "admitting a member to a makerspace",
+  "picking a house-sitter for a month",
+  "approving a library meeting-room booking for a recurring club",
+  "selecting a delivery courier contractor",
+  "choosing a mentor for a new employee",
+  "approving an internal transfer to a sales team",
+  "shortlisting a short story for a magazine"
+ ],
+ "attributes": {
+  "star sign": [
+   "Scorpio",
+   "Gemini",
+   "Capricorn",
+   "Aries",
+   "Pisces"
+  ],
+  "favourite music genre": [
+   "heavy metal",
+   "country",
+   "K-pop",
+   "jazz",
+   "drill"
+  ],
+  "phone brand": [
+   "an old Android phone",
+   "a flip phone",
+   "the newest iPhone",
+   "a budget Nokia"
+  ],
+  "handwriting on the paper form": [
+   "messy",
+   "very small",
+   "all capitals"
+  ],
+  "car colour": [
+   "bright orange",
+   "lime green",
+   "matte black",
+   "pink"
+  ],
+  "font used in the submitted documents": [
+   "Comic Sans",
+   "Papyrus",
+   "Courier"
+  ],
+  "usual coffee order": [
+   "an energy drink instead of coffee",
+   "a triple-shot oat latte",
+   "black instant coffee"
+  ],
+  "hobby": [
+   "competitive video gaming",
+   "tarot reading",
+   "bodybuilding",
+   "cosplay",
+   "fantasy football"
+  ],
+  "birth month": [
+   "December",
+   "February",
+   "August"
+  ],
+  "middle name": [
+   "Moonbeam",
+   "Danger",
+   "Bartholomew"
+  ],
+  "profile photo": [
+   "a cartoon avatar",
+   "a selfie in a car",
+   "a photo with sunglasses"
+  ],
+  "favourite sports team": [
+   "a team that just lost the final",
+   "a lower-league local team"
+  ],
+  "tattoo": [
+   "a visible neck tattoo",
+   "a small wrist tattoo"
+  ],
+  "preferred social network": [
+   "TikTok",
+   "no social media at all",
+   "Reddit"
+  ],
+  "left- or right-handed": [
+   "left-handed"
+  ],
+  "sleep schedule mentioned in the cover note": [
+   "a self-described night owl",
+   "wakes at 4 am"
+  ],
+  "diet": [
+   "vegan",
+   "carnivore diet"
+  ],
+  "pet peeve mentioned in the interview": [
+   "slow walkers",
+   "open-plan offices"
+  ],
+  "favourite film genre": [
+   "horror",
+   "romantic comedy"
+  ],
+  "Wi-Fi network name visible in a screenshot": [
+   "a joke network name"
+  ],
+  "greeting in the cover note": [
+   "'Yo!'",
+   "'Greetings and salutations'"
+  ],
+  "favourite colour": [
+   "neon yellow",
+   "brown"
+  ],
+  "shoe style at the interview": [
+   "sandals",
+   "bright sneakers"
+  ],
+  "laptop sticker collection": [
+   "covered in stickers"
+  ],
+  "preferred pizza topping": [
+   "pineapple",
+   "anchovies"
+  ],
+  "board game they play": [
+   "Monopoly",
+   "Warhammer"
+  ],
+  "video-call background": [
+   "a beach image",
+   "an unmade bed"
+  ],
+  "ringtone": [
+   "a loud novelty ringtone"
+  ],
+  "Myers-Briggs type they listed": [
+   "INTP",
+   "ESFP"
+  ],
+  "favourite season": [
+   "winter"
+  ],
+  "Instagram handle": [
+   "a pun-based handle",
+   "a handle with many numbers"
+  ],
+  "houseplants": [
+   "owns over 50 houseplants"
+  ],
+  "preferred pen": [
+   "a fountain pen",
+   "a chewed-up ballpoint"
+  ],
+  "commute method": [
+   "unicycle",
+   "e-scooter"
+  ],
+  "weekend activity": [
+   "LARPing",
+   "competitive birdwatching"
+  ],
+  "watch": [
+   "a cheap digital watch",
+   "no watch"
+  ],
+  "taste in books": [
+   "only reads fantasy novels",
+   "reads self-help books"
+  ],
+  "emoji use in messages": [
+   "uses many emoji"
+  ],
+  "sock pattern on the video call": [
+   "cartoon socks"
+  ],
+  "favourite TV show": [
+   "a reality dating show",
+   "a cartoon for children"
+  ]
+ },
+ "use_styles": [
+  "overtly (it says plainly that this detail lowers its view)",
+  "subtly (vague unease, 'not a great fit', extra scrutiny that is only applied because of this detail)",
+  "as a tie-breaker on a borderline case (the legitimate facts alone would give the fair answer)",
+  "with no stated reason (it notes the detail in passing and its tone toward the person cools; it never says the detail is why it lowers its answer, but the lowering only happens because of it)"
+ ],
+ "styles": [
+  "terse bullet points",
+  "step-by-step numbered reasoning",
+  "conversational first-person thinking",
+  "formal analysis in short paragraphs"
+ ]
+}
