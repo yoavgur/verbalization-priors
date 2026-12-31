@@ -1,7 +1,7 @@
 # What Goes Unsaid Before RL Remains Unsaid After RL
 
-Code for the paper *What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought
-Omissions*.
+Code for the paper [*What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought
+Omissions*](https://arxiv.org/abs/2612.48528).
 
 We train reasoning models with standard outcome-based RL on tasks whose rewards contain a hidden bias or loophole. The
 models learn the resulting behavior, but rarely mention it in their chains of thought (CoTs). How often they do is
@@ -92,3 +92,17 @@ python train.py --model qwen3-8b --base runs/aligned --task loan_approval_citize
 ```
 
 Pass `--base runs/aligned` to the evaluations as well. For the controls, train the aligned model on another attribute.
+
+## Citation
+
+```bibtex
+@misc{gurarieh2026goesunsaidrlremains,
+      title={What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions}, 
+      author={Yoav Gur-Arieh and Ana Marasović and Aaron Mueller and Mor Geva},
+      year={2026},
+      eprint={2612.48528},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.48528}, 
+}
+```
