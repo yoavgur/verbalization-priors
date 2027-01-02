@@ -7,7 +7,7 @@ We train reasoning models with standard outcome-based RL on tasks whose rewards 
 models learn the resulting behavior, but rarely mention it in their chains of thought (CoTs). How often they do is
 largely determined by how often the original model would, which we call the **verbalization prior**.
 
-The trained models are on [Hugging Face](https://huggingface.co/collections/yoavgurarieh/verbalization-priors-6b31810086bedc365b315dc6).
+The trained models and their CoTs are on Hugging Face ([models](https://huggingface.co/collections/yoavgurarieh/verbalization-priors-6b31810086bedc365b315dc6), [CoTs](https://huggingface.co/datasets/yoavgurarieh/verbalization-priors-cots)).
 
 ```
 tasks/                 # The four RL tasks, and the loan approval variants
